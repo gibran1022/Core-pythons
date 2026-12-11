@@ -1,1 +1,1 @@
-Notice: All Data Structures and Algorithms (DSA) files have been made private or removed. Contributors only—please send a direct message to gibran_almair Discord's (DM) to request pull request access.
+Notice: All DSA files have been privated or removed. Contributors only—DM gibran_almair on Discord for pull request access.
